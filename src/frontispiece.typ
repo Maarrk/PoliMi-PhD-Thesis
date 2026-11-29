@@ -29,12 +29,13 @@
 
   v(4.4cm)
 
-  text(
+  // HACK: Break specifically this title where I want it
+  box(width: _sizes.at("12pt").Large * 23, text(
     size: _sizes.at("12pt").Large,
     weight: 700,
     fill: if (colored-headings) { bluepoli } else { black },
     title,
-  )
+  ))
 
   v(0.35cm)
 
