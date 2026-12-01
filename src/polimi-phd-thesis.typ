@@ -138,7 +138,7 @@
   // FIGURES SETTINGS
 
   set figure(gap: 1.5em)
-  show figure: set block(breakable: true)
+  show figure: set block(breakable: false)
   show: _style-figures.with(
     colored-caption: colored-headings,
     heading-levels: if frontispiece == "phd" { 0 } else { 1 },
